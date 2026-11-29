@@ -1,8 +1,14 @@
 {
   "name": "@tkwf/opencode-shellfix",
-  "version": "2.3.4",
+  "version": "2.3.5",
   "description": "OpenCode Windows PowerShell 修复插件 — 中文不乱码、export→$env: 转换、命令错误检测、Git 免交互",
-  "keywords": ["opencode", "plugin", "powershell", "windows", "shellfix"],
+  "keywords": [
+    "opencode",
+    "plugin",
+    "powershell",
+    "windows",
+    "shellfix"
+  ],
   "homepage": "https://github.com/LoongBa/OpenCode-Plugins-ShellFix",
   "repository": {
     "type": "git",
@@ -13,7 +19,9 @@
   "author": "LoongBa (https://loongba.cn)",
   "type": "module",
   "main": "src/shell-fix.ts",
-  "files": ["src/"],
+  "files": [
+    "src/"
+  ],
   "publishConfig": {
     "access": "public"
   },
